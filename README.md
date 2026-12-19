@@ -6,7 +6,7 @@ This repository hosts public release builds and release documentation. The appli
 
 ## Download
 
-Get the latest Linux build from the [Releases page](https://github.com/mottosoup/motto-messenger/releases/latest).
+Get the latest Linux build from the [Releases page](https://github.com/mottosoup/iroh-message/releases/latest).
 
 The current release is **Linux x86-64** only. It is a dynamically linked executable and does not bundle its shared libraries.
 
